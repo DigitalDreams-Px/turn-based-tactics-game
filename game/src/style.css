@@ -1,0 +1,30 @@
+/* Emberfall Tactics page shell: the whole game is drawn on one 1280x720 canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #10131f; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: Georgia, "Times New Roman", serif;
+  background:
+    radial-gradient(1100px 520px at 50% -10%, #2b3358 0%, #10131f 62%),
+    #10131f;
+}
+#stage { padding: 10px; }
+#board {
+  display: block;
+  width: min(1280px, 98vw);
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .65), 0 0 0 1px #3a4166;
+  outline: none;
+  cursor: pointer;
+  background: #171b2e;
+}
+#board:focus-visible { box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 3px #f2b04e; }
+#fallback {
+  margin: 8px 2px 0;
+  color: #8f97bd;
+  font-size: 13px;
+  text-align: center;
+}
